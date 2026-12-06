@@ -8,10 +8,10 @@
    Every visitor sees it converted to their own time zone.
    ============================================================ */
 const TOURNAMENTS = [
-  { name: "Cup o' Singles - Final", time: "2026-12-06T13:15:00Z", mode: "Race", prize: "Special role", players: "2", location: "Various tracks", notes: "The final of Cup o' Singles, best of 5 series." },
-  { name: "Endurance Derby - The 3rd Edition", time: "2026-12-12T13:30:00Z", mode: "Race", prize: "Special role", players: "4", location: "Various tracks", notes: "12 rounds, 1 in each map." },
-  { name: "2026 Payback Marathon", time: "2026-12-25T16:00:00Z", mode: "Race", prize: "None", players: "6", location: "Destra City, Red Light District", notes: "10 lap on-foot race to celebrate Christmas." },
-  { name: "2026 Payback Merrython - Afterparty", time: "2026-12-25T16:25:00Z", mode: "None", prize: "None", players: "4", location: "None", notes: "Afterparty of the merrython. Roblox, Among Us, and more." }
+  { name: "Cup o' Singles - Final", time: "2026-12-06, 13:15 EEST", mode: "Race", prize: "Special role", players: "2", location: "Various tracks", notes: "The final of Cup o' Singles, best of 5 series." },
+  { name: "Endurance Derby - The 3rd Edition", time: "2026-12-12, 13:30 EEST", mode: "Race", prize: "Special role", players: "4", location: "Various tracks", notes: "12 rounds, 1 in each map." },
+  { name: "2026 Payback Merrython", time: "2026-12-25 16:00 EEST", mode: "Race", prize: "None", players: "6", location: "Destra City, Red Light District", notes: "10 lap on-foot race to celebrate Christmas." },
+  { name: "2026 Payback Merrython - Afterparty", time: "2026-12-25, 16:25 EEST", mode: "None", prize: "None", players: "4", location: "None", notes: "Afterparty of the merrython. Roblox, Among Us, and more." }
 ]
 
 const FIELDS = [
