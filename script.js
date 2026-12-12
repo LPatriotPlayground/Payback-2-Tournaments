@@ -8,8 +8,8 @@
    Every visitor sees it converted to their own time zone.
    ============================================================ */
 const TOURNAMENTS = [
-  { name: "Cup o' Singles - Final", time: "2026-12-06, 13:15 EEST", mode: "Race", prize: "Special role", players: "2", location: "Various tracks", notes: "The final of Cup o' Singles, best of 5 series." },
-  { name: "Endurance Derby - The 3rd Edition", time: "2026-12-12, 13:30 EEST", mode: "Race", prize: "Special role", players: "4", location: "Various tracks", notes: "12 rounds, 1 in each map." },
+  { name: "Cup o' Singles", time: Unknown", mode: "Race", prize: "Special role", players: "2", location: "Various tracks", notes: "Seasonal 1v1 racing tournament." },
+  { name: "Endurance Derby - The 3rd Edition", time: "2026-12-13, 13:30 EEST", mode: "Race", prize: "Special role", players: "4", location: "Various tracks", notes: "12 rounds, 1 in each map." },
   { name: "2026 Payback Merrython", time: "2026-12-25 16:00 EEST", mode: "Race", prize: "None", players: "6", location: "Destra City, Red Light District", notes: "10 lap on-foot race to celebrate Christmas." },
   { name: "2026 Payback Merrython - Afterparty", time: "2026-12-25, 16:25 EEST", mode: "None", prize: "None", players: "4", location: "None", notes: "Afterparty of the merrython. Roblox, Among Us, and more." }
 ]
